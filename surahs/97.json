@@ -1,0 +1,110 @@
+{
+  "code": 200,
+  "message": "Sukses",
+  "data": {
+    "nomor": 97,
+    "nama": "القدر",
+    "namaLatin": "Al-Qadr",
+    "jumlahAyat": 5,
+    "tempatTurun": "Mekah",
+    "arti": "Kemuliaan",
+    "deskripsi": "Surat Al Qadr terdiri atas 5 ayat, termasuk golongan surat-surat Makkiyah, diturunkan sesudah surat 'Abasa. Surat ini dinamai <i>Al Qadr</i> (kemuliaan), diambil dari perkataan <i>Al Qadr</i> yang terdapat pada ayat pertama surat ini.",
+    "audioFull": {
+      "01": "https://cdn.equran.id/audio-full/Abdullah-Al-Juhany/097.mp3",
+      "02": "https://cdn.equran.id/audio-full/Abdul-Muhsin-Al-Qasim/097.mp3",
+      "03": "https://cdn.equran.id/audio-full/Abdurrahman-as-Sudais/097.mp3",
+      "04": "https://cdn.equran.id/audio-full/Ibrahim-Al-Dossari/097.mp3",
+      "05": "https://cdn.equran.id/audio-full/Misyari-Rasyid-Al-Afasi/097.mp3",
+      "06": "https://cdn.equran.id/audio-full/Yasser-Al-Dosari/097.mp3"
+    },
+    "ayat": [
+      {
+        "nomorAyat": 1,
+        "teksArab": "اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ ",
+        "teksLatin": "Innā anzalnāhu fī lailatil-qadr(i).",
+        "teksIndonesia": "Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/097001.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/097001.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/097001.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/097001.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/097001.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/097001.mp3"
+        },
+        "tajweedHtml": "إِ<tajweed class=ghunnah>نّ</tajweed><tajweed class=madda_obligatory>َآ</tajweed> أَ<tajweed class=ikhafa>نز</tajweed>َلْنَ<tajweed class=madda_normal>ٰ</tajweed>هُ فِى لَيْلَةِ <tajweed class=ham_wasl>ا</tajweed>لْقَ<tajweed class=qalaqah>دْ</tajweed>رِ <span class=end>١</span>"
+      },
+      {
+        "nomorAyat": 2,
+        "teksArab": "وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِۗ",
+        "teksLatin": "Wa mā adrāka mā lailatul-qadr(i).",
+        "teksIndonesia": "Tahukah kamu apakah Lailatulqadar itu?",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/097002.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/097002.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/097002.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/097002.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/097002.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/097002.mp3"
+        },
+        "tajweedHtml": "وَم<tajweed class=madda_obligatory>َآ</tajweed> أَ<tajweed class=qalaqah>دْ</tajweed>رَ<tajweed class=madda_normal>ٮٰ</tajweed>كَ مَا لَيْلَةُ <tajweed class=ham_wasl>ا</tajweed>لْقَ<tajweed class=qalaqah>دْ</tajweed>رِ <span class=end>٢</span>"
+      },
+      {
+        "nomorAyat": 3,
+        "teksArab": "لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍۗ",
+        "teksLatin": "Lailatul-qadri khairum min alfi syahr(in).",
+        "teksIndonesia": "Lailatulqadar itu lebih baik daripada seribu bulan.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/097003.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/097003.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/097003.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/097003.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/097003.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/097003.mp3"
+        },
+        "tajweedHtml": "لَيْلَةُ <tajweed class=ham_wasl>ا</tajweed>لْقَ<tajweed class=qalaqah>دْ</tajweed>رِ خَيْ<tajweed class=idgham_ghunnah>رٌ م</tajweed>ِّنْ أَلْفِ شَهْرٍ <span class=end>٣</span>"
+      },
+      {
+        "nomorAyat": 4,
+        "teksArab": "تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍۛ",
+        "teksLatin": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+        "teksIndonesia": "Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/097004.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/097004.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/097004.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/097004.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/097004.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/097004.mp3"
+        },
+        "tajweedHtml": "تَنَزَّلُ <tajweed class=ham_wasl>ا</tajweed>لْمَلَ<tajweed class=madda_obligatory>ٰٓ</tajweed>ئِكَةُ وَ<tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>رُّوحُ فِيهَا بِإِذْنِ رَبِّه<tajweed class=idgham_shafawi>ِم م</tajweed>ِّ<tajweed class=ikhafa>ن ك</tajweed>ُلِّ أَمْرٍ <span class=end>٤</span>"
+      },
+      {
+        "nomorAyat": 5,
+        "teksArab": "سَلٰمٌۛ هِيَ حَتّٰى مَطْلَعِ الْفَجْرِ",
+        "teksLatin": "Salāmun hiya ḥattā maṭla‘il-fajr(i). ",
+        "teksIndonesia": "Sejahteralah (malam) itu sampai terbit fajar.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/097005.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/097005.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/097005.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/097005.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/097005.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/097005.mp3"
+        },
+        "tajweedHtml": "سَلَ<tajweed class=madda_normal>ٰ</tajweed>مٌ هِىَ حَتَّىٰ مَ<tajweed class=qalaqah>طْ</tajweed>لَعِ <tajweed class=ham_wasl>ا</tajweed>لْفَ<tajweed class=qalaqah>جْ</tajweed>رِ <span class=end>٥</span>"
+      }
+    ],
+    "suratSelanjutnya": {
+      "nomor": 98,
+      "nama": "البيّنة",
+      "namaLatin": "Al-Bayyinah",
+      "jumlahAyat": 8
+    },
+    "suratSebelumnya": {
+      "nomor": 96,
+      "nama": "العلق",
+      "namaLatin": "Al-'Alaq",
+      "jumlahAyat": 19
+    }
+  }
+}

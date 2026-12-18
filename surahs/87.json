@@ -1,0 +1,320 @@
+{
+  "code": 200,
+  "message": "Sukses",
+  "data": {
+    "nomor": 87,
+    "nama": "الاعلى",
+    "namaLatin": "Al-A'la",
+    "jumlahAyat": 19,
+    "tempatTurun": "Mekah",
+    "arti": "Maha Tinggi",
+    "deskripsi": "Surat ini terdiri atas 19 ayat, termasuk golongan surat-surat Makkiyyah, dan diturunkan sesudah surat At Takwiir. Nama <i>Al AÂ´laa</i> diambil dari kata <i>Al AÂ´laa</i> yang terdapat pada ayat pertama, berarti <i>Yang Paling Tinggi</i>. Muslim meriwayatkan dalam kitab Al Jumu'ah, dan diriwayatkan pula oleh Ashhaabus Sunan, dari Nu'man ibnu Basyir bahwa Rasulullah s.a.w. pada shalat dua hari Raya (Fitri dan Adha) dan shalat Jum'at membaca surat Al AÂ´laa pada rakaat pertama, dan surat Al Ghaasyiyah pada rakaat kedua.",
+    "audioFull": {
+      "01": "https://cdn.equran.id/audio-full/Abdullah-Al-Juhany/087.mp3",
+      "02": "https://cdn.equran.id/audio-full/Abdul-Muhsin-Al-Qasim/087.mp3",
+      "03": "https://cdn.equran.id/audio-full/Abdurrahman-as-Sudais/087.mp3",
+      "04": "https://cdn.equran.id/audio-full/Ibrahim-Al-Dossari/087.mp3",
+      "05": "https://cdn.equran.id/audio-full/Misyari-Rasyid-Al-Afasi/087.mp3",
+      "06": "https://cdn.equran.id/audio-full/Yasser-Al-Dosari/087.mp3"
+    },
+    "ayat": [
+      {
+        "nomorAyat": 1,
+        "teksArab": "سَبِّحِ اسْمَ رَبِّكَ الْاَعْلَىۙ ",
+        "teksLatin": "Sabbiḥisma rabbikal-a‘lā.",
+        "teksIndonesia": "Sucikanlah nama Tuhanmu Yang Maha Tinggi,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087001.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087001.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087001.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087001.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087001.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087001.mp3"
+        },
+        "tajweedHtml": "سَبِّحِ <tajweed class=ham_wasl>ا</tajweed>سْمَ رَبِّكَ <tajweed class=ham_wasl>ا</tajweed>لْأَعْلَى <span class=end>١</span>"
+      },
+      {
+        "nomorAyat": 2,
+        "teksArab": "الَّذِيْ خَلَقَ فَسَوّٰىۖ ",
+        "teksLatin": "Allażī khalaqa fasawwā.",
+        "teksIndonesia": "yang menciptakan, lalu menyempurnakan (ciptaan-Nya),",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087002.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087002.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087002.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087002.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087002.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087002.mp3"
+        },
+        "tajweedHtml": "الَّذِى خَلَقَ فَسَوَّىٰ <span class=end>٢</span>"
+      },
+      {
+        "nomorAyat": 3,
+        "teksArab": "وَالَّذِيْ قَدَّرَ فَهَدٰىۖ ",
+        "teksLatin": "Wal-lażī qaddara fahadā.",
+        "teksIndonesia": "yang menentukan kadar (masing-masing) dan memberi petunjuk,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087003.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087003.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087003.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087003.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087003.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087003.mp3"
+        },
+        "tajweedHtml": "وَ<tajweed class=ham_wasl>ا</tajweed>لَّذِى قَدَّرَ فَهَدَىٰ <span class=end>٣</span>"
+      },
+      {
+        "nomorAyat": 4,
+        "teksArab": "وَالَّذِيْٓ اَخْرَجَ الْمَرْعٰىۖ ",
+        "teksLatin": "Wal-lażī akhrajal-mar‘ā.",
+        "teksIndonesia": "dan yang menumbuhkan (rerumputan) padang gembala,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087004.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087004.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087004.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087004.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087004.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087004.mp3"
+        },
+        "tajweedHtml": "وَ<tajweed class=ham_wasl>ا</tajweed>لَّذ<tajweed class=madda_obligatory>ِىٓ</tajweed> أَخْرَجَ <tajweed class=ham_wasl>ا</tajweed>لْمَرْعَىٰ <span class=end>٤</span>"
+      },
+      {
+        "nomorAyat": 5,
+        "teksArab": "فَجَعَلَهٗ غُثَاۤءً اَحْوٰىۖ ",
+        "teksLatin": "Fa ja‘alahū guṡā'an aḥwā.",
+        "teksIndonesia": "lalu menjadikannya kering kehitam-hitaman.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087005.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087005.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087005.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087005.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087005.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087005.mp3"
+        },
+        "tajweedHtml": "فَجَعَلَه<tajweed class=madda_normal>ٗ</tajweed> غُث<tajweed class=madda_obligatory>َا</tajweed>ٓءً أَحْوَىٰ <span class=end>٥</span>"
+      },
+      {
+        "nomorAyat": 6,
+        "teksArab": "سَنُقْرِئُكَ فَلَا تَنْسٰىٓۖ ",
+        "teksLatin": "Sanuqri'uka falā tansā.",
+        "teksIndonesia": "Kami akan membacakan (Al-Qur’an) kepadamu (Nabi Muhammad) sehingga engkau tidak akan lupa,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087006.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087006.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087006.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087006.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087006.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087006.mp3"
+        },
+        "tajweedHtml": "سَنُ<tajweed class=qalaqah>قْ</tajweed>رِئُكَ فَلَا تَ<tajweed class=ikhafa>نس</tajweed>َىٰٓ <span class=end>٦</span>"
+      },
+      {
+        "nomorAyat": 7,
+        "teksArab": "اِلَّا مَا شَاۤءَ اللّٰهُۗ اِنَّهٗ يَعْلَمُ الْجَهْرَ وَمَا يَخْفٰىۗ ",
+        "teksLatin": "Illā mā syā'allāh(u), innahū ya‘lamul-jahra wa mā yakhfā.",
+        "teksIndonesia": "kecuali jika Allah menghendaki. Sesungguhnya Dia mengetahui yang terang dan yang tersembunyi.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087007.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087007.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087007.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087007.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087007.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087007.mp3"
+        },
+        "tajweedHtml": "إِلَّا مَا ش<tajweed class=madda_obligatory>َا</tajweed>ٓءَ <tajweed class=ham_wasl>ا</tajweed>للّٰهُۚ إِ<tajweed class=ghunnah>نّ</tajweed>َه<tajweed class=madda_normal>ٗ</tajweed> يَعْلَمُ <tajweed class=ham_wasl>ا</tajweed>لْجَهْرَ وَمَا يَخْفَىٰ <span class=end>٧</span>"
+      },
+      {
+        "nomorAyat": 8,
+        "teksArab": "وَنُيَسِّرُكَ لِلْيُسْرٰىۖ ",
+        "teksLatin": "Wa nuyassiruka lil-yusrā.",
+        "teksIndonesia": "Kami akan melapangkan bagimu jalan kemudahan (dalam segala urusan).",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087008.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087008.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087008.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087008.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087008.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087008.mp3"
+        },
+        "tajweedHtml": "وَنُيَسِّرُكَ لِلْيُسْرَىٰ <span class=end>٨</span>"
+      },
+      {
+        "nomorAyat": 9,
+        "teksArab": "فَذَكِّرْ اِنْ نَّفَعَتِ الذِّكْرٰىۗ ",
+        "teksLatin": "Fa żakkir in nafa‘atiż-żikrā.",
+        "teksIndonesia": "Maka, sampaikanlah peringatan jika peringatan itu bermanfaat.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087009.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087009.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087009.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087009.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087009.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087009.mp3"
+        },
+        "tajweedHtml": "فَذَكِّرْ إ<tajweed class=idgham_ghunnah>ِن ن</tajweed>َّفَعَتِ <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>ذِّكْرَىٰ <span class=end>٩</span>"
+      },
+      {
+        "nomorAyat": 10,
+        "teksArab": "سَيَذَّكَّرُ مَنْ يَّخْشٰىۙ ",
+        "teksLatin": "Sayażżakkaru may yakhsyā.",
+        "teksIndonesia": "Orang yang takut (kepada Allah) akan mengambil pelajaran,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087010.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087010.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087010.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087010.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087010.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087010.mp3"
+        },
+        "tajweedHtml": "سَيَذَّكَّرُ م<tajweed class=idgham_ghunnah>َن ي</tajweed>َخْشَىٰ <span class=end>١٠</span>"
+      },
+      {
+        "nomorAyat": 11,
+        "teksArab": "وَيَتَجَنَّبُهَا الْاَشْقَىۙ ",
+        "teksLatin": "Wa yatajannabuhal-asyqā.",
+        "teksIndonesia": "sedangkan orang-orang yang celaka (kafir) akan menjauhinya,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087011.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087011.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087011.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087011.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087011.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087011.mp3"
+        },
+        "tajweedHtml": "وَيَتَجَ<tajweed class=ghunnah>نّ</tajweed>َبُهَا <tajweed class=ham_wasl>ا</tajweed>لْأَشْقَى <span class=end>١١</span>"
+      },
+      {
+        "nomorAyat": 12,
+        "teksArab": "الَّذِيْ يَصْلَى النَّارَ الْكُبْرٰىۚ ",
+        "teksLatin": "Allażī yaṣlan-nāral-kubrā.",
+        "teksIndonesia": "(yaitu) orang yang akan memasuki api (neraka) yang besar.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087012.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087012.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087012.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087012.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087012.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087012.mp3"
+        },
+        "tajweedHtml": "الَّذِى يَصْلَى <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed><tajweed class=ghunnah>نّ</tajweed>َارَ <tajweed class=ham_wasl>ا</tajweed>لْكُ<tajweed class=qalaqah>بْ</tajweed>رَىٰ <span class=end>١٢</span>"
+      },
+      {
+        "nomorAyat": 13,
+        "teksArab": "ثُمَّ لَا يَمُوْتُ فِيْهَا وَلَا يَحْيٰىۗ ",
+        "teksLatin": "Ṡumma lā yamūtu fīhā wa lā yaḥyā.",
+        "teksIndonesia": "Selanjutnya, dia tidak mati dan tidak (pula) hidup di sana.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087013.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087013.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087013.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087013.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087013.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087013.mp3"
+        },
+        "tajweedHtml": "ثُ<tajweed class=ghunnah>مّ</tajweed>َ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ <span class=end>١٣</span>"
+      },
+      {
+        "nomorAyat": 14,
+        "teksArab": "قَدْ اَفْلَحَ مَنْ تَزَكّٰىۙ ",
+        "teksLatin": "Qad aflaḥa man tazakkā.",
+        "teksIndonesia": "Sungguh, beruntung orang yang menyucikan diri (dari kekafiran)",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087014.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087014.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087014.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087014.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087014.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087014.mp3"
+        },
+        "tajweedHtml": "قَ<tajweed class=qalaqah>دْ</tajweed> أَفْلَحَ مَ<tajweed class=ikhafa>ن ت</tajweed>َزَكَّىٰ <span class=end>١٤</span>"
+      },
+      {
+        "nomorAyat": 15,
+        "teksArab": "وَذَكَرَ اسْمَ رَبِّهٖ فَصَلّٰىۗ ",
+        "teksLatin": "Wa żakarasma rabbihī fa ṣallā.",
+        "teksIndonesia": "dan mengingat nama Tuhannya, lalu dia salat.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087015.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087015.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087015.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087015.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087015.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087015.mp3"
+        },
+        "tajweedHtml": "وَذَكَرَ <tajweed class=ham_wasl>ا</tajweed>سْمَ رَبِّه<tajweed class=madda_normal>ٖ</tajweed> فَصَلَّىٰ <span class=end>١٥</span>"
+      },
+      {
+        "nomorAyat": 16,
+        "teksArab": "بَلْ تُؤْثِرُوْنَ الْحَيٰوةَ الدُّنْيَاۖ ",
+        "teksLatin": "Bal tu'ṡirūnal-ḥayātad-dun-yā.",
+        "teksIndonesia": "Adapun kamu (orang-orang kafir) mengutamakan kehidupan dunia,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087016.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087016.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087016.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087016.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087016.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087016.mp3"
+        },
+        "tajweedHtml": "بَلْ تُؤْثِرُونَ <tajweed class=ham_wasl>ا</tajweed>لْحَيَ<tajweed class=slnt>و</tajweed><tajweed class=madda_normal>ٲ</tajweed>ةَ <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>دُّنْيَا <span class=end>١٦</span>"
+      },
+      {
+        "nomorAyat": 17,
+        "teksArab": "وَالْاٰخِرَةُ خَيْرٌ وَّاَبْقٰىۗ ",
+        "teksLatin": "Wal-ākhiratu khairuw wa abqā.",
+        "teksIndonesia": "padahal kehidupan akhirat itu lebih baik dan lebih kekal.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087017.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087017.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087017.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087017.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087017.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087017.mp3"
+        },
+        "tajweedHtml": "وَ<tajweed class=ham_wasl>ا</tajweed>لْأَخِرَةُ خَيْ<tajweed class=idgham_ghunnah>رٌ و</tajweed>َأَ<tajweed class=qalaqah>بْ</tajweed>قَىٰٓ <span class=end>١٧</span>"
+      },
+      {
+        "nomorAyat": 18,
+        "teksArab": "اِنَّ هٰذَا لَفِى الصُّحُفِ الْاُوْلٰىۙ ",
+        "teksLatin": "Inna hāżā lafiṣ-ṣuḥufil-ūlā.",
+        "teksIndonesia": "Sesungguhnya (penjelasan) ini terdapat dalam suhuf (lembaran-lembaran) yang terdahulu,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087018.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087018.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087018.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087018.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087018.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087018.mp3"
+        },
+        "tajweedHtml": "إِ<tajweed class=ghunnah>نّ</tajweed>َ هَ<tajweed class=madda_normal>ٰ</tajweed>ذَا لَفِى <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>صُّحُفِ <tajweed class=ham_wasl>ا</tajweed>لْأُولَىٰ <span class=end>١٨</span>"
+      },
+      {
+        "nomorAyat": 19,
+        "teksArab": "صُحُفِ اِبْرٰهِيْمَ وَمُوْسٰى ",
+        "teksLatin": "Ṣuḥufi ibrāhīma wa mūsā.",
+        "teksIndonesia": "(yaitu) suhuf (yang diturunkan kepada) Ibrahim dan Musa.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/087019.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/087019.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/087019.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/087019.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/087019.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/087019.mp3"
+        },
+        "tajweedHtml": "صُحُفِ إِ<tajweed class=qalaqah>بْ</tajweed>ر<tajweed class=madda_normal>ٰ</tajweed>هِيمَ وَمُوسَىٰ <span class=end>١٩</span>"
+      }
+    ],
+    "suratSelanjutnya": {
+      "nomor": 88,
+      "nama": "الغاشية",
+      "namaLatin": "Al-Gasyiyah",
+      "jumlahAyat": 26
+    },
+    "suratSebelumnya": {
+      "nomor": 86,
+      "nama": "الطارق",
+      "namaLatin": "At-Tariq",
+      "jumlahAyat": 17
+    }
+  }
+}

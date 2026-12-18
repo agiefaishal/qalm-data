@@ -1,0 +1,200 @@
+{
+  "code": 200,
+  "message": "Sukses",
+  "data": {
+    "nomor": 63,
+    "nama": "المنٰفقون",
+    "namaLatin": "Al-Munafiqun",
+    "jumlahAyat": 11,
+    "tempatTurun": "Madinah",
+    "arti": "Orang-Orang Munafik",
+    "deskripsi": "Surat ini terdiri atas 11 ayat, termasuk golongan surat-surat Madaniyyah, diturunkan sesudah surat Al Hajj. Surat ini dinamai <i>Al-Munaafiquun</i>  yang artinya orang-orang munafik, karena surat ini mengungkapkan  sifat-sifat orang-orang munafik.",
+    "audioFull": {
+      "01": "https://cdn.equran.id/audio-full/Abdullah-Al-Juhany/063.mp3",
+      "02": "https://cdn.equran.id/audio-full/Abdul-Muhsin-Al-Qasim/063.mp3",
+      "03": "https://cdn.equran.id/audio-full/Abdurrahman-as-Sudais/063.mp3",
+      "04": "https://cdn.equran.id/audio-full/Ibrahim-Al-Dossari/063.mp3",
+      "05": "https://cdn.equran.id/audio-full/Misyari-Rasyid-Al-Afasi/063.mp3",
+      "06": "https://cdn.equran.id/audio-full/Yasser-Al-Dosari/063.mp3"
+    },
+    "ayat": [
+      {
+        "nomorAyat": 1,
+        "teksArab": "اِذَا جَاۤءَكَ الْمُنٰفِقُوْنَ قَالُوْا نَشْهَدُ اِنَّكَ لَرَسُوْلُ اللّٰهِۘ وَاللّٰهُ يَعْلَمُ اِنَّكَ لَرَسُوْلُهٗۗ وَاللّٰهُ يَشْهَدُ اِنَّ الْمُنٰفِقِيْنَ لَكٰذِبُوْنَۚ ",
+        "teksLatin": "Iżā jā'akal-munāfiqūna qālū nasyhadu innaka larasūlullāh(i), wallāhu ya‘lamu innaka larasūluh(ū), wallāhu yasyhadu innal-munāfiqīna lakāżibūn(a).",
+        "teksIndonesia": "Apabila orang-orang munafik datang kepadamu (Nabi Muhammad), mereka berkata, “Kami bersaksi bahwa engkau adalah benar-benar utusan Allah.” Allah mengetahui bahwa engkau benar-benar utusan-Nya. Allah pun bersaksi bahwa orang-orang munafik itu benar-benar para pendusta.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063001.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063001.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063001.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063001.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063001.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063001.mp3"
+        },
+        "tajweedHtml": "إِذَا ج<tajweed class=madda_obligatory>َا</tajweed>ٓءَكَ <tajweed class=ham_wasl>ا</tajweed>لْمُنَ<tajweed class=madda_normal>ٰ</tajweed>فِقُونَ قَالُو<tajweed class=slnt>اْ</tajweed> نَشْهَدُ إِ<tajweed class=ghunnah>نّ</tajweed>َكَ لَرَسُولُ <tajweed class=ham_wasl>ا</tajweed>للّٰهِۗ وَ<tajweed class=ham_wasl>ا</tajweed>للّٰهُ يَعْلَمُ إِ<tajweed class=ghunnah>نّ</tajweed>َكَ لَرَسُولُه<tajweed class=madda_normal>ٗ</tajweed> وَ<tajweed class=ham_wasl>ا</tajweed>للّٰهُ يَشْهَدُ إِ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>لْمُنَ<tajweed class=madda_normal>ٰ</tajweed>فِقِينَ لَكَ<tajweed class=madda_normal>ٰ</tajweed>ذِب<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>١</span>"
+      },
+      {
+        "nomorAyat": 2,
+        "teksArab": "اِتَّخَذُوْٓا اَيْمَانَهُمْ جُنَّةً فَصَدُّوْا عَنْ سَبِيْلِ اللّٰهِۗ اِنَّهُمْ سَاۤءَ مَا كَانُوْا يَعْمَلُوْنَ ",
+        "teksLatin": "Ittakhażū aimānahum junnatan faṣaddū ‘an sabīlillāh(i), innahum sā'a mā kānū ya‘malūn(a).",
+        "teksIndonesia": "Mereka menjadikan sumpah-sumpah mereka sebagai perisai lalu mereka menghalang-halangi (orang lain) dari jalan Allah. Sesungguhnya apa yang selalu mereka kerjakan itu sangatlah buruk.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063002.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063002.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063002.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063002.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063002.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063002.mp3"
+        },
+        "tajweedHtml": "اِتَّخَذ<tajweed class=madda_obligatory>ُوٓ</tajweed><tajweed class=slnt>اْ</tajweed> أَيْمَ<tajweed class=madda_normal>ٰ</tajweed>نَهُمْ جُ<tajweed class=ghunnah>نّ</tajweed>َ<tajweed class=ikhafa>ةً ف</tajweed>َصَدُّو<tajweed class=slnt>اْ</tajweed> عَ<tajweed class=ikhafa>ن س</tajweed>َبِيلِ <tajweed class=ham_wasl>ا</tajweed>للّٰهِۚ إِ<tajweed class=ghunnah>نّ</tajweed>َهُمْ س<tajweed class=madda_obligatory>َا</tajweed>ٓءَ مَا كَانُو<tajweed class=slnt>اْ</tajweed> يَعْمَل<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٢</span>"
+      },
+      {
+        "nomorAyat": 3,
+        "teksArab": "ذٰلِكَ بِاَنَّهُمْ اٰمَنُوْا ثُمَّ كَفَرُوْا فَطُبِعَ عَلٰى قُلُوْبِهِمْ فَهُمْ لَا يَفْقَهُوْنَ ",
+        "teksLatin": "Żālika bi'annahum āmanū ṡumma kafarū faṭubi‘a ‘alā qulūbihim fahum lā yafqahūn(a).",
+        "teksIndonesia": "Yang demikian itu karena sesungguhnya mereka telah beriman, kemudian kufur. Maka, hati mereka dikunci sehingga tidak dapat mengerti.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063003.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063003.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063003.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063003.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063003.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063003.mp3"
+        },
+        "tajweedHtml": "ذ<tajweed class=madda_normal>ٰ</tajweed>لِكَ بِأَ<tajweed class=ghunnah>نّ</tajweed>َهُمْ ءَامَنُو<tajweed class=slnt>اْ</tajweed> ثُ<tajweed class=ghunnah>مّ</tajweed>َ كَفَرُو<tajweed class=slnt>اْ</tajweed> فَطُبِعَ عَلَىٰ قُلُوبِهِمْ فَهُمْ لَا يَفْقَه<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٣</span>"
+      },
+      {
+        "nomorAyat": 4,
+        "teksArab": "۞ وَاِذَا رَاَيْتَهُمْ تُعْجِبُكَ اَجْسَامُهُمْۗ وَاِنْ يَّقُوْلُوْا تَسْمَعْ لِقَوْلِهِمْۗ  كَاَنَّهُمْ خُشُبٌ مُّسَنَّدَةٌۗ يَحْسَبُوْنَ كُلَّ صَيْحَةٍ عَلَيْهِمْۗ هُمُ الْعَدُوُّ فَاحْذَرْهُمْۗ قَاتَلَهُمُ اللّٰهُۖ اَنّٰى يُؤْفَكُوْنَ",
+        "teksLatin": "Wa iżā ra'aitahum tu‘jibuka ajsāmuhum, wa iy yaqūlū tasma‘ liqaulihim, ka'annahum khusyubum musannadah(tun), yaḥsabūna kulla ṣaiḥatin ‘alaihim, humul-‘aduwwu faḥżarhum, qātalahumullāh(u), annā yu'fakūn(a).",
+        "teksIndonesia": "Apabila engkau melihat mereka, tubuhnya mengagumkanmu. Jika mereka bertutur kata, engkau mendengarkan tutur katanya (dengan saksama karena kefasihannya). Mereka bagaikan (seonggok) kayu yang tersandar. Mereka mengira bahwa setiap teriakan (kutukan) ditujukan kepada mereka. Mereka itulah musuh (yang sebenarnya). Maka, waspadalah terhadap mereka. Semoga Allah membinasakan mereka. Bagaimanakah mereka dapat dipalingkan (dari kebenaran)?",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063004.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063004.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063004.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063004.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063004.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063004.mp3"
+        },
+        "tajweedHtml": "۞ وَإِذَا رَأَيْتَهُمْ تُعْجِبُكَ أَ<tajweed class=qalaqah>جْ</tajweed>سَامُهُمْۖ وَإ<tajweed class=idgham_ghunnah>ِن ي</tajweed>َقُولُو<tajweed class=slnt>اْ</tajweed> تَسْمَعْ لِقَوْلِهِمْۖ كَأَ<tajweed class=ghunnah>نّ</tajweed>َهُمْ خُشُ<tajweed class=idgham_ghunnah>بٌ م</tajweed>ُّسَ<tajweed class=ghunnah>نّ</tajweed>َدَ<tajweed class=idgham_ghunnah>ةٌۖ ي</tajweed>َحْسَبُونَ كُلَّ صَيْحَةٍ عَلَيْهِمْۚ هُمُ <tajweed class=ham_wasl>ا</tajweed>لْعَدُوُّ فَ<tajweed class=ham_wasl>ا</tajweed>حْذَرْهُمْۚ قَ<tajweed class=madda_normal>ٰ</tajweed>تَلَهُمُ <tajweed class=ham_wasl>ا</tajweed>للّٰهُۖ أَ<tajweed class=ghunnah>نّ</tajweed>َىٰ يُؤْفَك<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٤</span>"
+      },
+      {
+        "nomorAyat": 5,
+        "teksArab": "وَاِذَا قِيْلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُوْلُ اللّٰهِ لَوَّوْا رُءُوْسَهُمْ وَرَاَيْتَهُمْ يَصُدُّوْنَ وَهُمْ مُّسْتَكْبِرُوْنَ ",
+        "teksLatin": "Wa iżā qīla lahum ta‘ālau yastagfir lakum rasūlullāhi lawwau ru'ūsahum wa ra'aitahum yaṣuddūna wa hum mustakbirūn(a).",
+        "teksIndonesia": "Apabila dikatakan kepada mereka, “Marilah (beriman) agar Rasulullah memohonkan ampunan bagimu,” mereka membuang muka dan engkau melihat mereka menolak (ajakan itu) sambil menyombongkan diri.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063005.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063005.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063005.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063005.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063005.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063005.mp3"
+        },
+        "tajweedHtml": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْ<tajweed class=slnt>اْ</tajweed> يَسْتَغْفِرْ لَكُمْ رَسُولُ <tajweed class=ham_wasl>ا</tajweed>للّٰهِ لَوَّوْ<tajweed class=slnt>اْ</tajweed> رُءُوسَهُمْ وَرَأَيْتَهُمْ يَصُدُّونَ وَه<tajweed class=idgham_shafawi>ُم م</tajweed>ُّسْتَكْبِر<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٥</span>"
+      },
+      {
+        "nomorAyat": 6,
+        "teksArab": "سَوَاۤءٌ عَلَيْهِمْ اَسْتَغْفَرْتَ لَهُمْ اَمْ لَمْ تَسْتَغْفِرْ لَهُمْۗ  لَنْ يَّغْفِرَ اللّٰهُ لَهُمْۗ اِنَّ اللّٰهَ لَا يَهْدِى الْقَوْمَ الْفٰسِقِيْنَ ",
+        "teksLatin": "Sawā'un ‘alaihim astagfarta lahum am lam tastagfir lahum, lay yagfirallāhu lahum, innallāha lā yahdil-qaumal-fāsiqīn(a).",
+        "teksIndonesia": "Sama saja bagi mereka apakah engkau (Nabi Muhammad) memohonkan ampunan untuk mereka atau tidak, Allah tidak akan mengampuni mereka. Sesungguhnya Allah tidak akan memberi petunjuk kepada kaum fasik.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063006.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063006.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063006.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063006.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063006.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063006.mp3"
+        },
+        "tajweedHtml": "سَو<tajweed class=madda_obligatory>َا</tajweed>ٓءٌ عَلَيْهِمْ أَسْتَغْفَرْتَ لَهُمْ أَمْ لَمْ تَسْتَغْفِرْ لَهُمْ ل<tajweed class=idgham_ghunnah>َن ي</tajweed>َغْفِرَ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ لَهُمْۚ إِ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ لَا يَهْدِى <tajweed class=ham_wasl>ا</tajweed>لْقَوْمَ <tajweed class=ham_wasl>ا</tajweed>لْفَ<tajweed class=madda_normal>ٰ</tajweed>سِق<tajweed class=madda_permissible>ِي</tajweed>نَ <span class=end>٦</span>"
+      },
+      {
+        "nomorAyat": 7,
+        "teksArab": "هُمُ الَّذِيْنَ يَقُوْلُوْنَ لَا تُنْفِقُوْا عَلٰى مَنْ عِنْدَ رَسُوْلِ اللّٰهِ حَتّٰى يَنْفَضُّوْاۗ وَلِلّٰهِ خَزَاۤىِٕنُ السَّمٰوٰتِ وَالْاَرْضِۙ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَفْقَهُوْنَ ",
+        "teksLatin": "Humul-lażīna yaqūlūna lā tunfiqū ‘alā man ‘inda rasūlillāhi ḥattā yanfaḍḍū, wa lillāhi khazā'inus-samāwāti wal-arḍ(i), wa lākinnal-munāfiqīna lā yafqahūn(a).",
+        "teksIndonesia": "Merekalah orang-orang yang berkata (kepada kaum Ansar), “Janganlah bersedekah kepada orang-orang (Muhajirin) yang ada di sisi Rasulullah sampai mereka bubar (meninggalkan Rasulullah),” padahal milik Allahlah perbendaharaan langit dan bumi. Akan tetapi, orang-orang munafik itu tidak mengerti.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063007.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063007.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063007.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063007.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063007.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063007.mp3"
+        },
+        "tajweedHtml": "هُمُ <tajweed class=ham_wasl>ا</tajweed>لَّذِينَ يَقُولُونَ لَا تُ<tajweed class=ikhafa>نف</tajweed>ِقُو<tajweed class=slnt>اْ</tajweed> عَلَىٰ مَنْ عِ<tajweed class=ikhafa>ند</tajweed>َ رَسُولِ <tajweed class=ham_wasl>ا</tajweed>للّٰهِ حَتَّىٰ يَ<tajweed class=ikhafa>نف</tajweed>َضُّو<tajweed class=slnt>اْۗ</tajweed> وَلِلّٰهِ خَز<tajweed class=madda_obligatory>َا</tajweed>ٓئِنُ <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>سَّمَ<tajweed class=madda_normal>ٰ</tajweed>و<tajweed class=madda_normal>ٰ</tajweed>تِ وَ<tajweed class=ham_wasl>ا</tajweed>لْأَرْضِ وَلَ<tajweed class=madda_normal>ٰ</tajweed>كِ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>لْمُنَ<tajweed class=madda_normal>ٰ</tajweed>فِقِينَ لَا يَفْقَه<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٧</span>"
+      },
+      {
+        "nomorAyat": 8,
+        "teksArab": "يَقُوْلُوْنَ لَىِٕنْ رَّجَعْنَآ اِلَى الْمَدِيْنَةِ لَيُخْرِجَنَّ الْاَعَزُّ مِنْهَا الْاَذَلَّۗ وَلِلّٰهِ الْعِزَّةُ وَلِرَسُوْلِهٖ وَلِلْمُؤْمِنِيْنَ وَلٰكِنَّ الْمُنٰفِقِيْنَ لَا يَعْلَمُوْنَ ",
+        "teksLatin": "Yaqūlūna la'ir raja‘nā ilal-madīnati layukhrijannal-a‘azzu minhal-ażall(a), wa lillāhil-‘izzatu wa lirasūlihī wa lil-mu'minīna wa lākinnal-munāfiqīna lā ya‘lamūn(a).",
+        "teksIndonesia": "Mereka berkata, “Sungguh, jika kita kembali ke Madinah (dari perang Bani Mustaliq), pastilah orang yang kuat akan mengusir orang-orang yang lemah dari sana,” padahal kekuatan itu hanyalah milik Allah, Rasul-Nya, dan orang-orang mukmin. Akan tetapi, orang-orang munafik itu tidak mengetahui.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063008.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063008.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063008.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063008.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063008.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063008.mp3"
+        },
+        "tajweedHtml": "يَقُولُونَ لَئ<tajweed class=idgham_wo_ghunnah>ِن ر</tajweed>َّجَعْن<tajweed class=madda_obligatory>َآ</tajweed> إِلَى <tajweed class=ham_wasl>ا</tajweed>لْمَدِينَةِ لَيُخْرِجَ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>لْأَعَزُّ مِنْهَا <tajweed class=ham_wasl>ا</tajweed>لْأَذَلَّۚ وَلِلّٰهِ <tajweed class=ham_wasl>ا</tajweed>لْعِزَّةُ وَلِرَسُولِه<tajweed class=madda_normal>ٖ</tajweed> وَلِلْمُؤْمِنِينَ وَلَ<tajweed class=madda_normal>ٰ</tajweed>كِ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>لْمُنَ<tajweed class=madda_normal>ٰ</tajweed>فِقِينَ لَا يَعْلَم<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٨</span>"
+      },
+      {
+        "nomorAyat": 9,
+        "teksArab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُلْهِكُمْ اَمْوَالُكُمْ وَلَآ اَوْلَادُكُمْ عَنْ ذِكْرِ اللّٰهِۚ وَمَنْ يَّفْعَلْ ذٰلِكَ فَاُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ ",
+        "teksLatin": "Yā ayyuhal-lażīna āmanū lā tulhikum amwālukum wa lā aulādukum ‘an żikrillāh(i), wa may yaf‘al żālika fa ulā'ika humul-khāsirūn(a).",
+        "teksIndonesia": "Wahai orang-orang yang beriman, janganlah harta bendamu dan anak-anakmu membuatmu lalai dari mengingat Allah. Siapa yang berbuat demikian, mereka itulah orang-orang yang merugi.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063009.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063009.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063009.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063009.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063009.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063009.mp3"
+        },
+        "tajweedHtml": "يَ<tajweed class=madda_obligatory>ٰٓ</tajweed>أَيُّهَا <tajweed class=ham_wasl>ا</tajweed>لَّذِينَ ءَامَنُو<tajweed class=slnt>اْ</tajweed> لَا تُلْهِكُمْ أَمْو<tajweed class=madda_normal>ٰ</tajweed>لُكُمْ وَل<tajweed class=madda_obligatory>َآ</tajweed> أَوْلَ<tajweed class=madda_normal>ٰ</tajweed>دُكُمْ عَ<tajweed class=ikhafa>ن ذ</tajweed>ِكْرِ <tajweed class=ham_wasl>ا</tajweed>للّٰهِۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>َفْعَلْ ذ<tajweed class=madda_normal>ٰ</tajweed>لِكَ فَأُ<tajweed class=slnt>وْ</tajweed>لَ<tajweed class=madda_obligatory>ٰٓ</tajweed>ئِكَ هُمُ <tajweed class=ham_wasl>ا</tajweed>لْخَ<tajweed class=madda_normal>ٰ</tajweed>سِر<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>٩</span>"
+      },
+      {
+        "nomorAyat": 10,
+        "teksArab": "وَاَنْفِقُوْا مِنْ مَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ اَحَدَكُمُ الْمَوْتُ فَيَقُوْلَ رَبِّ لَوْلَآ اَخَّرْتَنِيْٓ اِلٰٓى اَجَلٍ قَرِيْبٍۚ فَاَصَّدَّقَ وَاَكُنْ مِّنَ الصّٰلِحِيْنَ ",
+        "teksLatin": "Wa anfiqū mimmā razaqnākum min qabli ay ya'tiya aḥadakumul-mautu fa yaqūla rabbi lau lā akhkhartanī ilā ajalin qarīb(in), fa aṣṣaddaqa wa akum minaṣ-ṣāliḥīn(a).",
+        "teksIndonesia": "Infakkanlah sebagian dari apa yang telah Kami anugerahkan kepadamu sebelum kematian datang kepada salah seorang di antaramu. Dia lalu berkata (sambil menyesal), “Ya Tuhanku, sekiranya Engkau berkenan menunda (kematian)-ku sedikit waktu lagi, aku akan dapat bersedekah dan aku akan termasuk orang-orang saleh.”",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063010.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063010.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063010.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063010.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063010.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063010.mp3"
+        },
+        "tajweedHtml": "وَأَ<tajweed class=ikhafa>نف</tajweed>ِقُو<tajweed class=slnt>اْ</tajweed> م<tajweed class=idgham_ghunnah>ِن م</tajweed>َّا رَزَ<tajweed class=qalaqah>قْ</tajweed>نَ<tajweed class=madda_normal>ٰ</tajweed>ك<tajweed class=idgham_shafawi>ُم م</tajweed>ِّ<tajweed class=ikhafa>ن ق</tajweed>َ<tajweed class=qalaqah>بْ</tajweed>لِ أ<tajweed class=idgham_ghunnah>َن ي</tajweed>َأْتِىَ أَحَدَكُمُ <tajweed class=ham_wasl>ا</tajweed>لْمَوْتُ فَيَقُولَ رَبِّ لَوْل<tajweed class=madda_obligatory>َآ</tajweed> أَخَّرْتَن<tajweed class=madda_obligatory>ِىٓ</tajweed> إِلَ<tajweed class=madda_obligatory>ىٰٓ</tajweed> أَجَ<tajweed class=ikhafa>لٍ ق</tajweed>َرِي<tajweed class=ikhafa>بٍ ف</tajweed>َأَصَّدَّقَ وَأَك<tajweed class=idgham_ghunnah>ُن م</tajweed>ِّنَ <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>صَّ<tajweed class=madda_normal>ٰ</tajweed>لِح<tajweed class=madda_permissible>ِي</tajweed>نَ <span class=end>١٠</span>"
+      },
+      {
+        "nomorAyat": 11,
+        "teksArab": "وَلَنْ يُّؤَخِّرَ اللّٰهُ نَفْسًا اِذَا جَاۤءَ اَجَلُهَاۗ وَاللّٰهُ خَبِيْرُۢ بِمَا تَعْمَلُوْنَ ",
+        "teksLatin": "Wa lay yu'akhkhirallāhu nafsan iżā jā'a ajaluhā, wallāhu khabīrum bimā ta‘malūn(a).",
+        "teksIndonesia": "Allah tidak akan menunda (kematian) seseorang apabila waktu kematiannya telah datang. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/063011.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/063011.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/063011.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/063011.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/063011.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/063011.mp3"
+        },
+        "tajweedHtml": "وَل<tajweed class=idgham_ghunnah>َن ي</tajweed>ُؤَخِّرَ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ نَفْسًا إِذَا ج<tajweed class=madda_obligatory>َا</tajweed>ٓءَ أَجَلُهَاۚ وَ<tajweed class=ham_wasl>ا</tajweed>للّٰهُ خَبِي<tajweed class=iqlab>رُۢ ب</tajweed>ِمَا تَعْمَل<tajweed class=madda_permissible>ُو</tajweed>نَ <span class=end>١١</span>"
+      }
+    ],
+    "suratSelanjutnya": {
+      "nomor": 64,
+      "nama": "التغابن",
+      "namaLatin": "At-Tagabun",
+      "jumlahAyat": 18
+    },
+    "suratSebelumnya": {
+      "nomor": 62,
+      "nama": "الجمعة",
+      "namaLatin": "Al-Jumu'ah",
+      "jumlahAyat": 11
+    }
+  }
+}

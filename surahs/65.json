@@ -1,0 +1,215 @@
+{
+  "code": 200,
+  "message": "Sukses",
+  "data": {
+    "nomor": 65,
+    "nama": "الطلاق",
+    "namaLatin": "At-Talaq",
+    "jumlahAyat": 12,
+    "tempatTurun": "Madinah",
+    "arti": "Talak",
+    "deskripsi": "Surat ini terdiri atas 12 ayat, termasuk golongan surat-surat Madaniyyah, diturunkan sesudah surat Al Insaan. Dinamai surat <i>Ath Thalaaq</i> karena kebanyakan ayat-ayatnya mengenai masalah talak dan yang berhubungan dengan masalah itu.",
+    "audioFull": {
+      "01": "https://cdn.equran.id/audio-full/Abdullah-Al-Juhany/065.mp3",
+      "02": "https://cdn.equran.id/audio-full/Abdul-Muhsin-Al-Qasim/065.mp3",
+      "03": "https://cdn.equran.id/audio-full/Abdurrahman-as-Sudais/065.mp3",
+      "04": "https://cdn.equran.id/audio-full/Ibrahim-Al-Dossari/065.mp3",
+      "05": "https://cdn.equran.id/audio-full/Misyari-Rasyid-Al-Afasi/065.mp3",
+      "06": "https://cdn.equran.id/audio-full/Yasser-Al-Dosari/065.mp3"
+    },
+    "ayat": [
+      {
+        "nomorAyat": 1,
+        "teksArab": "يٰٓاَيُّهَا النَّبِيُّ اِذَا طَلَّقْتُمُ النِّسَاۤءَ فَطَلِّقُوْهُنَّ لِعِدَّتِهِنَّ وَاَحْصُوا الْعِدَّةَۚ وَاتَّقُوا اللّٰهَ رَبَّكُمْۚ  لَا تُخْرِجُوْهُنَّ مِنۢ بُيُوْتِهِنَّ وَلَا يَخْرُجْنَ اِلَّآ اَنْ يَّأْتِيْنَ بِفَاحِشَةٍ مُّبَيِّنَةٍۗ وَتِلْكَ حُدُوْدُ اللّٰهِۗ وَمَنْ يَّتَعَدَّ حُدُوْدَ اللّٰهِ فَقَدْ ظَلَمَ نَفْسَهٗۗ لَا تَدْرِيْ لَعَلَّ اللّٰهَ يُحْدِثُ بَعْدَ ذٰلِكَ اَمْرًا",
+        "teksLatin": "Yā ayyuhan-nabiyyu iżā ṭallaqtumun-nisā'a fa ṭalliqūhunna li‘iddatihinna wa aḥṣul-‘iddah(ta), wattaqullāha rabbakum, lā tukhrijūhunna mim buyūtihinna wa lā yakhrujna illā ay ya'tīna bifāḥisyatim mubayyinah(tin), wa tilka ḥudūdullāh(i), wa may yata‘adda ḥudūdallāhi faqad ẓalama nafsah(ū), lā tadrī la‘allallāha yuḥdiṡu ba‘da żālika amrā(n).",
+        "teksIndonesia": "Wahai Nabi, apabila kamu menceraikan istri-istrimu, hendaklah kamu ceraikan mereka pada waktu mereka dapat (menghadapi) idahnya (yang wajar), dan hitunglah waktu idah itu, serta bertakwalah kepada Allah Tuhanmu. Janganlah kamu keluarkan mereka dari rumahnya dan janganlah (diizinkan) keluar kecuali jika mereka mengerjakan perbuatan keji yang jelas. Itulah hukum-hukum Allah. Siapa melanggar hukum-hukum Allah, maka sungguh, dia telah berbuat zalim terhadap dirinya sendiri. Kamu tidak mengetahui boleh jadi setelah itu Allah mengadakan suatu ketentuan yang baru.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065001.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065001.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065001.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065001.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065001.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065001.mp3"
+        },
+        "tajweedHtml": "يَ<tajweed class=madda_obligatory>ٰٓ</tajweed>أَيُّهَا <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed><tajweed class=ghunnah>نّ</tajweed>َبِىُّ إِذَا طَلَّ<tajweed class=qalaqah>قْ</tajweed>تُمُ <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed><tajweed class=ghunnah>نّ</tajweed>ِس<tajweed class=madda_obligatory>َا</tajweed>ٓءَ فَطَلِّقُوهُ<tajweed class=ghunnah>نّ</tajweed>َ لِعِدَّتِهِ<tajweed class=ghunnah>نّ</tajweed>َ وَأَحْصُو<tajweed class=slnt>اْ</tajweed> <tajweed class=ham_wasl>ا</tajweed>لْعِدَّةَۖ وَ<tajweed class=ham_wasl>ا</tajweed>تَّقُو<tajweed class=slnt>اْ</tajweed> <tajweed class=ham_wasl>ا</tajweed>للّٰهَ رَبَّكُمْۖ لَا تُخْرِجُوهُ<tajweed class=ghunnah>نّ</tajweed>َ م<tajweed class=iqlab>ِنۢ ب</tajweed>ُيُوتِهِ<tajweed class=ghunnah>نّ</tajweed>َ وَلَا يَخْرُ<tajweed class=qalaqah>جْ</tajweed>نَ إِلّ<tajweed class=madda_obligatory>َآ</tajweed> أ<tajweed class=idgham_ghunnah>َن ي</tajweed>َأْتِينَ بِفَ<tajweed class=madda_normal>ٰ</tajweed>حِشَ<tajweed class=idgham_ghunnah>ةٍ م</tajweed>ُّبَيِّنَ<tajweed class=idgham_ghunnah>ةٍۚ و</tajweed>َتِلْكَ حُدُودُ <tajweed class=ham_wasl>ا</tajweed>للّٰهِۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>َتَعَدَّ حُدُودَ <tajweed class=ham_wasl>ا</tajweed>للّٰهِ فَقَ<tajweed class=qalaqah>دْ</tajweed> ظَلَمَ نَفْسَه<tajweed class=madda_normal>ٗ</tajweed>ۚ لَا تَ<tajweed class=qalaqah>دْ</tajweed>رِى لَعَلَّ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ يُحْدِثُ بَعْدَ ذ<tajweed class=madda_normal>ٰ</tajweed>لِكَ أَمْرًا <span class=end>١</span>"
+      },
+      {
+        "nomorAyat": 2,
+        "teksArab": "فَاِذَا بَلَغْنَ اَجَلَهُنَّ فَاَمْسِكُوْهُنَّ بِمَعْرُوْفٍ اَوْ فَارِقُوْهُنَّ بِمَعْرُوْفٍ وَّاَشْهِدُوْا ذَوَيْ عَدْلٍ مِّنْكُمْ وَاَقِيْمُوا الشَّهَادَةَ لِلّٰهِۗ ذٰلِكُمْ يُوْعَظُ بِهٖ مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ ەۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مَخْرَجًاۙ",
+        "teksLatin": "Fa iżā balagna ajalahunna fa amsikūhunna bima‘rūfin au fāriqūhunna bima‘rūfiw wa asyhidū żawai ‘adlim minkum wa aqīmusy-syahādata lillāh(i), żālikum yū‘aẓu bihī man kāna yu'minu billāhi wal-yaumil-ākhir(i), wa may yattaqillāha yaj‘al lahū makhrajā(n).",
+        "teksIndonesia": "Apabila mereka telah mendekati akhir idahnya, rujuklah dengan mereka secara baik atau lepaskanlah mereka secara baik dan persaksikanlah dengan dua orang saksi yang adil dari kamu dan hendaklah kamu tegakkan kesaksian itu karena Allah. Yang demikian itu dinasihatkan kepada orang-orang di antara kamu yang beriman kepada Allah dan hari akhir. Siapa yang bertakwa kepada Allah, niscaya Dia akan membukakan jalan keluar baginya",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065002.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065002.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065002.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065002.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065002.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065002.mp3"
+        },
+        "tajweedHtml": "فَإِذَا بَلَغْنَ أَجَلَهُ<tajweed class=ghunnah>نّ</tajweed>َ فَأَمْسِكُوهُ<tajweed class=ghunnah>نّ</tajweed>َ بِمَعْرُوفٍ أَوْ فَارِقُوهُ<tajweed class=ghunnah>نّ</tajweed>َ بِمَعْرُو<tajweed class=idgham_ghunnah>فٍ و</tajweed>َأَشْهِدُو<tajweed class=slnt>اْ</tajweed> ذَوَىْ عَ<tajweed class=qalaqah>دْ</tajweed><tajweed class=idgham_ghunnah>لٍ م</tajweed>ِّ<tajweed class=ikhafa>نك</tajweed>ُمْ وَأَقِيمُو<tajweed class=slnt>اْ</tajweed> <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>شَّهَ<tajweed class=madda_normal>ٰ</tajweed>دَةَ لِلّٰهِۚ ذ<tajweed class=madda_normal>ٰ</tajweed>لِكُمْ يُوعَظُ بِه<tajweed class=madda_normal>ٖ</tajweed> مَ<tajweed class=ikhafa>ن ك</tajweed>َانَ يُؤْمِنُ بِ<tajweed class=ham_wasl>ا</tajweed>للّٰهِ وَ<tajweed class=ham_wasl>ا</tajweed>لْيَوْمِ <tajweed class=ham_wasl>ا</tajweed>لْأَخِرِۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>َتَّقِ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ يَ<tajweed class=qalaqah>جْ</tajweed>عَل لّٰه<tajweed class=madda_normal>ٗ</tajweed> مَخْرَجًا <span class=end>٢</span>"
+      },
+      {
+        "nomorAyat": 3,
+        "teksArab": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗۗ اِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا ",
+        "teksLatin": "Wa yarzuqhu min ḥaiṡu lā yaḥtasib(u), wa may yatawakkal ‘alallāhi fa huwa ḥasbuh(ū), innallāha bāligu amrih(ī), qad ja‘alallāhu likulli syai'in qadrā(n).",
+        "teksIndonesia": "dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga. Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065003.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065003.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065003.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065003.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065003.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065003.mp3"
+        },
+        "tajweedHtml": "وَيَرْزُ<tajweed class=qalaqah>قْ</tajweed>هُ مِنْ حَيْثُ لَا يَحْتَسِبُۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>َتَوَكَّلْ عَلَى <tajweed class=ham_wasl>ا</tajweed>للّٰهِ فَهُوَ حَسْبُه<tajweed class=madda_obligatory>ٗٓۚ</tajweed> إِ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ بَ<tajweed class=madda_normal>ٰ</tajweed>لِغُ أَمْرِه<tajweed class=madda_normal>ٖ</tajweed>ۚ قَ<tajweed class=qalaqah>دْ</tajweed> جَعَلَ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ لِكُلِّ ش<tajweed class=ikhafa>َىْءٍ ق</tajweed>َ<tajweed class=qalaqah>دْ</tajweed>رًا <span class=end>٣</span>"
+      },
+      {
+        "nomorAyat": 4,
+        "teksArab": "وَالّٰۤـِٔيْ يَىِٕسْنَ مِنَ الْمَحِيْضِ مِنْ نِّسَاۤىِٕكُمْ اِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلٰثَةُ اَشْهُرٍۙ وَّالّٰۤـِٔيْ لَمْ يَحِضْنَۗ وَاُولٰتُ الْاَحْمَالِ اَجَلُهُنَّ اَنْ يَّضَعْنَ حَمْلَهُنَّۗ وَمَنْ يَّتَّقِ اللّٰهَ يَجْعَلْ لَّهٗ مِنْ اَمْرِهٖ يُسْرًا ",
+        "teksLatin": "Wal-lā'ī ya'isna minal-maḥīḍi min nisā'ikum inirtabtum fa ‘iddatuhunna ṡalāṡatu asyhur(in), wal-lā'ī lam yaḥiḍn(a), wa ulātul-aḥmāli ajaluhunna ay yaḍa‘na ḥamlahunn(a), wa may yattaqillāha yaj‘al lahū min amrihī yusrā(n).",
+        "teksIndonesia": "Perempuan-perempuan yang tidak mungkin haid lagi (menopause) di antara istri-istrimu jika kamu ragu-ragu (tentang masa idahnya) maka idahnya adalah tiga bulan. Begitu (pula) perempuan-perempuan yang tidak haid (belum dewasa). Adapun perempuan-perempuan yang hamil, waktu idah mereka adalah sampai mereka melahirkan kandungannya. Siapa yang bertakwa kepada Allah, niscaya Dia menjadikan kemudahan baginya dalam urusannya.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065004.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065004.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065004.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065004.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065004.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065004.mp3"
+        },
+        "tajweedHtml": "وَ<tajweed class=ham_wasl>ا</tajweed>لَّ<tajweed class=madda_obligatory>ـٰٓ</tajweed>ــِٔى يَئِسْنَ مِنَ <tajweed class=ham_wasl>ا</tajweed>لْمَحِيضِ م<tajweed class=idgham_ghunnah>ِن ن</tajweed>ِّس<tajweed class=madda_obligatory>َا</tajweed>ٓئِكُمْ إِنِ <tajweed class=ham_wasl>ا</tajweed>رْتَ<tajweed class=qalaqah>بْ</tajweed>تُمْ فَعِدَّتُهُ<tajweed class=ghunnah>نّ</tajweed>َ ثَلَ<tajweed class=madda_normal>ٰ</tajweed>ثَةُ أَشْهُ<tajweed class=idgham_ghunnah>رٍ و</tajweed>َ<tajweed class=ham_wasl>ا</tajweed>لَّ<tajweed class=madda_obligatory>ـٰٓ</tajweed>ــِٔى لَمْ يَحِضْنَۚ وَأُ<tajweed class=slnt>وْ</tajweed>لَ<tajweed class=madda_normal>ٰ</tajweed>تُ <tajweed class=ham_wasl>ا</tajweed>لْأَحْمَالِ أَجَلُهُ<tajweed class=ghunnah>نّ</tajweed>َ أ<tajweed class=idgham_ghunnah>َن ي</tajweed>َضَعْنَ حَمْلَهُ<tajweed class=ghunnah>نّ</tajweed>َۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>َتَّقِ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ يَ<tajweed class=qalaqah>جْ</tajweed>عَل لّٰه<tajweed class=madda_normal>ٗ</tajweed> مِنْ أَمْرِه<tajweed class=madda_normal>ٖ</tajweed> يُسْرًا <span class=end>٤</span>"
+      },
+      {
+        "nomorAyat": 5,
+        "teksArab": "ذٰلِكَ اَمْرُ اللّٰهِ اَنْزَلَهٗٓ اِلَيْكُمْۗ وَمَنْ يَّتَّقِ اللّٰهَ يُكَفِّرْ عَنْهُ سَيِّاٰتِهٖ وَيُعْظِمْ لَهٗٓ اَجْرًا ",
+        "teksLatin": "Żālika amrullāhi anzalahū ilaikum, wa may yattaqillāha yukaffir ‘anhu sayyi'ātihī wa yu‘ẓim lahū ajrā(n).",
+        "teksIndonesia": "(Ketentuan idah) itu merupakan perintah Allah yang diturunkan-Nya kepada kamu. Siapa yang bertakwa kepada Allah, niscaya Allah akan menghapus kesalahan-kesalahannya dan akan memperbesar pahala baginya.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065005.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065005.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065005.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065005.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065005.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065005.mp3"
+        },
+        "tajweedHtml": "ذ<tajweed class=madda_normal>ٰ</tajweed>لِكَ أَمْرُ <tajweed class=ham_wasl>ا</tajweed>للّٰهِ أَ<tajweed class=ikhafa>نز</tajweed>َلَه<tajweed class=madda_obligatory>ٗٓ</tajweed> إِلَيْكُمْۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>َتَّقِ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ يُكَفِّرْ عَنْهُ سَيِّـَٔـاتِه<tajweed class=madda_normal>ٖ</tajweed> وَيُعْظِمْ لَه<tajweed class=madda_obligatory>ٗٓ</tajweed> أَ<tajweed class=qalaqah>جْ</tajweed>رًا <span class=end>٥</span>"
+      },
+      {
+        "nomorAyat": 6,
+        "teksArab": "اَسْكِنُوْهُنَّ مِنْ حَيْثُ سَكَنْتُمْ مِّنْ وُّجْدِكُمْ وَلَا تُضَاۤرُّوْهُنَّ لِتُضَيِّقُوْا عَلَيْهِنَّۗ وَاِنْ كُنَّ اُولٰتِ حَمْلٍ فَاَنْفِقُوْا عَلَيْهِنَّ حَتّٰى يَضَعْنَ حَمْلَهُنَّۚ فَاِنْ اَرْضَعْنَ لَكُمْ فَاٰتُوْهُنَّ اُجُوْرَهُنَّۚ وَأْتَمِرُوْا بَيْنَكُمْ بِمَعْرُوْفٍۚ وَاِنْ تَعَاسَرْتُمْ فَسَتُرْضِعُ لَهٗٓ اُخْرٰىۗ ",
+        "teksLatin": "Askinūhunna min ḥaiṡu sakantum miw wujdikum wa lā tuḍārrūhunna lituḍayyiqū ‘alaihinn(a), wa in kunna ulāti ḥamlin fa anfiqū ‘alaihinna ḥattā yaḍa‘na ḥamlahunn(a), fa in arḍa‘na lakum fa ātūhunna ujūrahunn(a), wa'tamirū bainakum bima‘rūf(in), wa in ta‘āsartum fasaturḍi‘u lahū ukhrā.",
+        "teksIndonesia": "Tempatkanlah mereka (para istri yang dicerai) di mana kamu bertempat tinggal menurut kemampuanmu dan janganlah kamu menyusahkan mereka untuk menyempitkan (hati) mereka. Jika mereka (para istri yang dicerai) itu sedang hamil, maka berikanlah kepada mereka nafkahnya sampai mereka melahirkan, kemudian jika mereka menyusukan (anak-anak)-mu maka berikanlah imbalannya kepada mereka; dan musyawarahkanlah di antara kamu (segala sesuatu) dengan baik; dan jika kamu sama-sama menemui kesulitan (dalam hal penyusuan), maka perempuan lain boleh menyusukan (anak itu) untuknya.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065006.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065006.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065006.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065006.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065006.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065006.mp3"
+        },
+        "tajweedHtml": "أَسْكِنُوهُ<tajweed class=ghunnah>نّ</tajweed>َ مِنْ حَيْثُ سَكَ<tajweed class=ikhafa>نت</tajweed><tajweed class=idgham_shafawi>ُم م</tajweed>ّ<tajweed class=idgham_ghunnah>ِن و</tajweed>ُ<tajweed class=qalaqah>جْ</tajweed>دِكُمْ وَلَا تُض<tajweed class=madda_necessary>َا</tajweed>ٓرُّوهُ<tajweed class=ghunnah>نّ</tajweed>َ لِتُضَيِّقُو<tajweed class=slnt>اْ</tajweed> عَلَيْهِ<tajweed class=ghunnah>نّ</tajweed>َۚ وَإِ<tajweed class=ikhafa>ن ك</tajweed>ُ<tajweed class=ghunnah>نّ</tajweed>َ أُ<tajweed class=slnt>وْ</tajweed>لَ<tajweed class=madda_normal>ٰ</tajweed>تِ حَمْ<tajweed class=ikhafa>لٍ ف</tajweed>َأَ<tajweed class=ikhafa>نف</tajweed>ِقُو<tajweed class=slnt>اْ</tajweed> عَلَيْهِ<tajweed class=ghunnah>نّ</tajweed>َ حَتَّىٰ يَضَعْنَ حَمْلَهُ<tajweed class=ghunnah>نّ</tajweed>َۚ فَإِنْ أَرْضَعْنَ لَكُمْ فَـَٔـاتُوهُ<tajweed class=ghunnah>نّ</tajweed>َ أُجُورَهُ<tajweed class=ghunnah>نّ</tajweed>َۖ وَأْتَمِرُو<tajweed class=slnt>اْ</tajweed> بَيْنَك<tajweed class=ikhafa_shafawi>ُم ب</tajweed>ِمَعْرُو<tajweed class=idgham_ghunnah>فٍۖ و</tajweed>َإِ<tajweed class=ikhafa>ن ت</tajweed>َعَاسَرْتُمْ فَسَتُرْضِعُ لَه<tajweed class=madda_obligatory>ٗٓ</tajweed> أُخْرَىٰ <span class=end>٦</span>"
+      },
+      {
+        "nomorAyat": 7,
+        "teksArab": "لِيُنْفِقْ ذُوْ سَعَةٍ مِّنْ سَعَتِهٖۗ وَمَنْ قُدِرَ عَلَيْهِ رِزْقُهٗ فَلْيُنْفِقْ مِمَّآ اٰتٰىهُ اللّٰهُۗ لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا مَآ اٰتٰىهَاۗ سَيَجْعَلُ اللّٰهُ بَعْدَ عُسْرٍ يُّسْرًا ",
+        "teksLatin": "Liyunfiq żū sa‘atim min sa‘atih(ī), wa man qudira ‘alaihi rizquhū falyunfiq mimmā ātāhullāh(u), lā yukallifullāhu nafsan illā mā ātāhā, sayaj‘alullāhu ba‘da ‘usriy yusrā(n).",
+        "teksIndonesia": "Hendaklah orang yang lapang (rezekinya) memberi nafkah menurut kemampuannya, dan orang yang disempitkan rezekinya, hendaklah memberi nafkah dari apa (harta) yang dianugerahkan Allah kepadanya. Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065007.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065007.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065007.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065007.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065007.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065007.mp3"
+        },
+        "tajweedHtml": "لِيُ<tajweed class=ikhafa>نف</tajweed>ِ<tajweed class=qalaqah>قْ</tajweed> ذُو سَعَ<tajweed class=idgham_ghunnah>ةٍ م</tajweed>ِّ<tajweed class=ikhafa>ن س</tajweed>َعَتِه<tajweed class=madda_normal>ٖ</tajweed>ۖ وَمَ<tajweed class=ikhafa>ن ق</tajweed>ُدِرَ عَلَيْهِ رِزْقُه<tajweed class=madda_normal>ٗ</tajweed> فَلْيُ<tajweed class=ikhafa>نف</tajweed>ِ<tajweed class=qalaqah>قْ</tajweed> مِ<tajweed class=ghunnah>مّ</tajweed><tajweed class=madda_obligatory>َآ</tajweed> ءَاتَ<tajweed class=madda_normal>ٰ</tajweed>هُ <tajweed class=ham_wasl>ا</tajweed>للّٰهُۚ لَا يُكَلِّفُ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ نَفْسًا إِلَّا م<tajweed class=madda_obligatory>َآ</tajweed> ءَاتَ<tajweed class=madda_normal>ٰ</tajweed>هَاۚ سَيَ<tajweed class=qalaqah>جْ</tajweed>عَلُ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ بَعْدَ عُسْ<tajweed class=idgham_ghunnah>رٍ ي</tajweed>ُسْرًا <span class=end>٧</span>"
+      },
+      {
+        "nomorAyat": 8,
+        "teksArab": "وَكَاَيِّنْ مِّنْ قَرْيَةٍ عَتَتْ عَنْ اَمْرِ رَبِّهَا وَرُسُلِهٖ فَحَاسَبْنٰهَا حِسَابًا شَدِيْدًاۙ وَّعَذَّبْنٰهَا عَذَابًا نُّكْرًا ",
+        "teksLatin": "Wa ka'ayyim min qaryatin ‘atat ‘an amri rabbihā wa rusulihī fa ḥāsabnāhā ḥisāban syadīdā(n), wa ‘ażżabnāhā ‘ażāban nukrā(n).",
+        "teksIndonesia": "Betapa banyak (penduduk) negeri yang mendurhakai perintah Tuhan mereka dan rasul-rasul-Nya, maka Kami buat perhitungan terhadap penduduk negeri itu dengan perhitungan yang ketat, dan Kami azab mereka dengan azab yang mengerikan.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065008.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065008.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065008.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065008.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065008.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065008.mp3"
+        },
+        "tajweedHtml": "وَكَأَيّ<tajweed class=idgham_ghunnah>ِن م</tajweed>ِّ<tajweed class=ikhafa>ن ق</tajweed>َرْيَةٍ عَتَتْ عَنْ أَمْرِ رَبِّهَا وَرُسُلِه<tajweed class=madda_normal>ٖ</tajweed> فَحَاسَ<tajweed class=qalaqah>بْ</tajweed>نَ<tajweed class=madda_normal>ٰ</tajweed>هَا حِسَا<tajweed class=ikhafa>بًا ش</tajweed>َدِي<tajweed class=idgham_ghunnah>دًا و</tajweed>َعَذَّ<tajweed class=qalaqah>بْ</tajweed>نَ<tajweed class=madda_normal>ٰ</tajweed>هَا عَذَا<tajweed class=idgham_ghunnah>بًا ن</tajweed>ُّكْرًا <span class=end>٨</span>"
+      },
+      {
+        "nomorAyat": 9,
+        "teksArab": "فَذَاقَتْ وَبَالَ اَمْرِهَا وَكَانَ عَاقِبَةُ اَمْرِهَا خُسْرًا ",
+        "teksLatin": "Fa żāqat wabāla amrihā wa kāna ‘āqibatu amrihā khusrā(n).",
+        "teksIndonesia": "Maka, mereka telah merasakan akibat buruk dari perbuatannya, dan akibat perbuatan mereka itu adalah kerugian yang besar.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065009.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065009.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065009.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065009.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065009.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065009.mp3"
+        },
+        "tajweedHtml": "فَذَاقَتْ وَبَالَ أَمْرِهَا وَكَانَ عَ<tajweed class=madda_normal>ٰ</tajweed>قِبَةُ أَمْرِهَا خُسْرًا <span class=end>٩</span>"
+      },
+      {
+        "nomorAyat": 10,
+        "teksArab": "اَعَدَّ اللّٰهُ لَهُمْ عَذَابًا شَدِيْدًا فَاتَّقُوا اللّٰهَ يٰٓاُولِى الْاَلْبَابِۛ الَّذِيْنَ اٰمَنُوْاۛ قَدْ اَنْزَلَ اللّٰهُ اِلَيْكُمْ ذِكْرًاۙ ",
+        "teksLatin": "A‘addallāhu lahum ‘ażāban syadīdan fattaqullāha yā ulil-albāb(i) - allażīna āmanū - qad anzalallāhu ilaikum żikrā(n).",
+        "teksIndonesia": "Allah telah menyediakan azab yang sangat pedih bagi mereka. Maka, bertakwalah kepada Allah, wahai ululalbab (orang-orang yang berakal sehat, berhati bersih, dan cerdas,) (yaitu) orang-orang yang beriman. Sungguh, Allah telah menurunkan peringatan kepadamu",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065010.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065010.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065010.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065010.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065010.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065010.mp3"
+        },
+        "tajweedHtml": "أَعَدَّ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ لَهُمْ عَذَا<tajweed class=ikhafa>بًا ش</tajweed>َدِي<tajweed class=ikhafa>دًاۖ ف</tajweed>َ<tajweed class=ham_wasl>ا</tajweed>تَّقُو<tajweed class=slnt>اْ</tajweed> <tajweed class=ham_wasl>ا</tajweed>للّٰهَ يَ<tajweed class=madda_obligatory>ٰٓ</tajweed>أُ<tajweed class=slnt>وْ</tajweed>لِى <tajweed class=ham_wasl>ا</tajweed>لْأَلْبَ<tajweed class=madda_normal>ٰ</tajweed>بِ <tajweed class=ham_wasl>ا</tajweed>لَّذِينَ ءَامَنُو<tajweed class=slnt>اْۚ</tajweed> قَ<tajweed class=qalaqah>دْ</tajweed> أَ<tajweed class=ikhafa>نز</tajweed>َلَ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ إِلَيْكُمْ ذِكْرًا <span class=end>١٠</span>"
+      },
+      {
+        "nomorAyat": 11,
+        "teksArab": "رَّسُوْلًا يَّتْلُوْا عَلَيْكُمْ اٰيٰتِ اللّٰهِ مُبَيِّنٰتٍ لِّيُخْرِجَ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ مِنَ الظُّلُمٰتِ اِلَى النُّوْرِۗ وَمَنْ يُّؤْمِنۢ بِاللّٰهِ وَيَعْمَلْ صَالِحًا يُّدْخِلْهُ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَآ اَبَدًاۗ قَدْ اَحْسَنَ اللّٰهُ لَهٗ رِزْقًا ",
+        "teksLatin": "Rasūlay yatlū ‘alaikum āyātillāhi mubayyinātil liyukhrijal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti minaẓ-ẓulumāti ilan-nūr(i), wa may yu'mim billāhi wa ya‘mal ṣāliḥay yudkhilhu jannātin tajrī min taḥtihal-anhāru khālidīna fīhā abadā(n), qad aḥsanallāhu lahū rizqā(n).",
+        "teksIndonesia": "(berupa) seorang Rasul yang membacakan ayat-ayat Allah kepadamu yang menerangkan (bermacam-macam hukum) agar dia mengeluarkan orang-orang yang beriman dan mengerjakan kebajikan dari kegelapan kepada cahaya. Siapa yang beriman kepada Allah dan mengerjakan kebajikan, niscaya akan Dia masukkan ke dalam surga-surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Sungguh, Allah telah menganugerahkan rezeki yang baik kepadanya.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065011.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065011.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065011.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065011.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065011.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065011.mp3"
+        },
+        "tajweedHtml": "رَّسُول<tajweed class=idgham_ghunnah>اً ي</tajweed>َتْلُو<tajweed class=slnt>اْ</tajweed> عَلَيْكُمْ ءَايَ<tajweed class=madda_normal>ٰ</tajweed>تِ <tajweed class=ham_wasl>ا</tajweed>للّٰهِ مُبَيِّنَ<tajweed class=madda_normal>ٰ</tajweed><tajweed class=idgham_wo_ghunnah>تٍ ل</tajweed>ِّيُخْرِجَ <tajweed class=ham_wasl>ا</tajweed>لَّذِينَ ءَامَنُو<tajweed class=slnt>اْ</tajweed> وَعَمِلُو<tajweed class=slnt>اْ</tajweed> <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>صَّ<tajweed class=madda_normal>ٰ</tajweed>لِحَ<tajweed class=madda_normal>ٰ</tajweed>تِ مِنَ <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed>ظُّلُمَ<tajweed class=madda_normal>ٰ</tajweed>تِ إِلَى <tajweed class=ham_wasl>ا</tajweed><tajweed class=laam_shamsiyah>ل</tajweed><tajweed class=ghunnah>نّ</tajweed>ُورِۚ وَم<tajweed class=idgham_ghunnah>َن ي</tajweed>ُؤْم<tajweed class=iqlab>ِنۢ ب</tajweed>ِ<tajweed class=ham_wasl>ا</tajweed>للّٰهِ وَيَعْمَلْ صَ<tajweed class=madda_normal>ٰ</tajweed>لِ<tajweed class=idgham_ghunnah>حًا ي</tajweed>ُ<tajweed class=qalaqah>دْ</tajweed>خِلْهُ جَ<tajweed class=ghunnah>نّ</tajweed>َ<tajweed class=madda_normal>ٰ</tajweed><tajweed class=ikhafa>تٍ ت</tajweed>َ<tajweed class=qalaqah>جْ</tajweed>رِى مِ<tajweed class=ikhafa>ن ت</tajweed>َحْتِهَا <tajweed class=ham_wasl>ا</tajweed>لْأَنْهَ<tajweed class=madda_normal>ٰ</tajweed>رُ خَ<tajweed class=madda_normal>ٰ</tajweed>لِدِينَ فِيه<tajweed class=madda_obligatory>َآ</tajweed> أَبَ<tajweed class=ikhafa>دًاۖ ق</tajweed>َ<tajweed class=qalaqah>دْ</tajweed> أَحْسَنَ <tajweed class=ham_wasl>ا</tajweed>للّٰهُ لَه<tajweed class=madda_normal>ٗ</tajweed> رِزْقًا <span class=end>١١</span>"
+      },
+      {
+        "nomorAyat": 12,
+        "teksArab": "اَللّٰهُ الَّذِيْ خَلَقَ سَبْعَ سَمٰوٰتٍ وَّمِنَ الْاَرْضِ مِثْلَهُنَّۗ يَتَنَزَّلُ الْاَمْرُ بَيْنَهُنَّ لِتَعْلَمُوْٓا اَنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ ەۙ وَّاَنَّ اللّٰهَ قَدْ اَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا",
+        "teksLatin": "Allāhul-lażī khalaqa sab‘a samāwātiw wa minal-arḍi miṡlahunn(a), yatanazzalul-amru bainahunna lita‘lamū annallāha ‘alā kulli syai'in qadīr(un), wa annallāha qad aḥāṭa bikulli syai'in ‘ilmā(n).",
+        "teksIndonesia": "Allahlah yang menciptakan tujuh langit dan (menciptakan pula) bumi seperti itu. Perintah-Nya berlaku padanya agar kamu mengetahui bahwa Allah Maha Kuasa atas segala sesuatu dan ilmu Allah benar-benar meliputi segala sesuatu.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/065012.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/065012.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/065012.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/065012.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/065012.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/065012.mp3"
+        },
+        "tajweedHtml": "اَللّٰهُ <tajweed class=ham_wasl>ا</tajweed>لَّذِى خَلَقَ سَ<tajweed class=qalaqah>بْ</tajweed>عَ سَمَ<tajweed class=madda_normal>ٰ</tajweed>و<tajweed class=madda_normal>ٰ</tajweed><tajweed class=idgham_ghunnah>تٍ و</tajweed>َمِنَ <tajweed class=ham_wasl>ا</tajweed>لْأَرْضِ مِثْلَهُ<tajweed class=ghunnah>نّ</tajweed>َ يَتَنَزَّلُ <tajweed class=ham_wasl>ا</tajweed>لْأَمْرُ بَيْنَهُ<tajweed class=ghunnah>نّ</tajweed>َ لِتَعْلَم<tajweed class=madda_obligatory>ُوٓ</tajweed><tajweed class=slnt>اْ</tajweed> أَ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ عَلَىٰ كُلِّ ش<tajweed class=ikhafa>َىْءٍ ق</tajweed>َدِي<tajweed class=idgham_ghunnah>رٌ و</tajweed>َأَ<tajweed class=ghunnah>نّ</tajweed>َ <tajweed class=ham_wasl>ا</tajweed>للّٰهَ قَ<tajweed class=qalaqah>دْ</tajweed> أَحَاطَ بِكُلِّ شَىْءٍ عِلْمَۢا <span class=end>١٢</span>"
+      }
+    ],
+    "suratSelanjutnya": {
+      "nomor": 66,
+      "nama": "التحريم",
+      "namaLatin": "At-Tahrim",
+      "jumlahAyat": 12
+    },
+    "suratSebelumnya": {
+      "nomor": 64,
+      "nama": "التغابن",
+      "namaLatin": "At-Tagabun",
+      "jumlahAyat": 18
+    }
+  }
+}

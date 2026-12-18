@@ -1,0 +1,170 @@
+{
+  "code": 200,
+  "message": "Sukses",
+  "data": {
+    "nomor": 104,
+    "nama": "الهمزة",
+    "namaLatin": "Al-Humazah",
+    "jumlahAyat": 9,
+    "tempatTurun": "Mekah",
+    "arti": "Pengumpat",
+    "deskripsi": "Surat Al Humazah terdiri atas 9 ayat, termasuk golongan surat-surat Makkiyyah, diturunkan sesudah surat Al Qiyaamah. Dinamai <i>Al Humazah</i> (pengumpat) diambil dari perkataan <i>Humazah</i> yang terdapat pada ayat pertama surat ini.",
+    "audioFull": {
+      "01": "https://cdn.equran.id/audio-full/Abdullah-Al-Juhany/104.mp3",
+      "02": "https://cdn.equran.id/audio-full/Abdul-Muhsin-Al-Qasim/104.mp3",
+      "03": "https://cdn.equran.id/audio-full/Abdurrahman-as-Sudais/104.mp3",
+      "04": "https://cdn.equran.id/audio-full/Ibrahim-Al-Dossari/104.mp3",
+      "05": "https://cdn.equran.id/audio-full/Misyari-Rasyid-Al-Afasi/104.mp3",
+      "06": "https://cdn.equran.id/audio-full/Yasser-Al-Dosari/104.mp3"
+    },
+    "ayat": [
+      {
+        "nomorAyat": 1,
+        "teksArab": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
+        "teksLatin": "Wailul likulli humazatil-lumazah(tin).",
+        "teksIndonesia": "Celakalah setiap pengumpat lagi pencela",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104001.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104001.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104001.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104001.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104001.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104001.mp3"
+        },
+        "tajweedHtml": "وَيْ<tajweed class=idgham_wo_ghunnah>لٌ ل</tajweed>ِّكُلِّ هُمَزَ<tajweed class=idgham_wo_ghunnah>ةٍ ل</tajweed>ُّمَزَةٍ <span class=end>١</span>"
+      },
+      {
+        "nomorAyat": 2,
+        "teksArab": " ۨالَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
+        "teksLatin": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+        "teksIndonesia": "yang mengumpulkan harta dan menghitung-hitungnya.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104002.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104002.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104002.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104002.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104002.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104002.mp3"
+        },
+        "tajweedHtml": "الَّذِى جَمَعَ مَال<tajweed class=idgham_ghunnah>اً و</tajweed>َعَدَّدَهٗ <span class=end>٢</span>"
+      },
+      {
+        "nomorAyat": 3,
+        "teksArab": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+        "teksLatin": "Yaḥsabu anna mālahū akhladah(ū).",
+        "teksIndonesia": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104003.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104003.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104003.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104003.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104003.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104003.mp3"
+        },
+        "tajweedHtml": "يَحْسَبُ أَ<tajweed class=ghunnah>نّ</tajweed>َ مَالَه<tajweed class=madda_obligatory>ٗٓ</tajweed> أَخْلَدَهٗ <span class=end>٣</span>"
+      },
+      {
+        "nomorAyat": 4,
+        "teksArab": "كَلَّا لَيُنۢبَذَنَّ فِى الْحُطَمَةِۖ",
+        "teksLatin": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+        "teksIndonesia": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104004.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104004.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104004.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104004.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104004.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104004.mp3"
+        },
+        "tajweedHtml": "كَلَّاۖ لَيُ<tajweed class=iqlab>نۢب</tajweed>َذَ<tajweed class=ghunnah>نّ</tajweed>َ فِى <tajweed class=ham_wasl>ا</tajweed>لْحُطَمَةِ <span class=end>٤</span>"
+      },
+      {
+        "nomorAyat": 5,
+        "teksArab": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُۗ",
+        "teksLatin": "Wa mā adrāka mal-ḥuṭamah(tu).",
+        "teksIndonesia": "Tahukah kamu apakah (neraka) Hutamah?",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104005.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104005.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104005.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104005.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104005.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104005.mp3"
+        },
+        "tajweedHtml": "وَم<tajweed class=madda_obligatory>َآ</tajweed> أَ<tajweed class=qalaqah>دْ</tajweed>رَ<tajweed class=madda_normal>ٮٰ</tajweed>كَ مَا <tajweed class=ham_wasl>ا</tajweed>لْحُطَمَةُ <span class=end>٥</span>"
+      },
+      {
+        "nomorAyat": 6,
+        "teksArab": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+        "teksLatin": "Nārullāhil-mūqadah(tu).",
+        "teksIndonesia": "(Ia adalah) api (azab) Allah yang dinyalakan",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104006.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104006.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104006.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104006.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104006.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104006.mp3"
+        },
+        "tajweedHtml": "نَارُ <tajweed class=ham_wasl>ا</tajweed>للّٰهِ <tajweed class=ham_wasl>ا</tajweed>لْمُوقَدَةُ <span class=end>٦</span>"
+      },
+      {
+        "nomorAyat": 7,
+        "teksArab": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+        "teksLatin": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+        "teksIndonesia": "yang (membakar) naik sampai ke hati.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104007.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104007.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104007.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104007.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104007.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104007.mp3"
+        },
+        "tajweedHtml": "الَّتِى تَطَّلِعُ عَلَى <tajweed class=ham_wasl>ا</tajweed>لْأَفْــِٔدَةِ <span class=end>٧</span>"
+      },
+      {
+        "nomorAyat": 8,
+        "teksArab": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
+        "teksLatin": "Innahā ‘alaihim mu'ṣadah(tun).",
+        "teksIndonesia": "Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104008.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104008.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104008.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104008.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104008.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104008.mp3"
+        },
+        "tajweedHtml": "إِ<tajweed class=ghunnah>نّ</tajweed>َهَا عَلَيْه<tajweed class=idgham_shafawi>ِم م</tajweed>ُّؤْصَدَةٌ <span class=end>٨</span>"
+      },
+      {
+        "nomorAyat": 9,
+        "teksArab": "فِيْ عَمَدٍ مُّمَدَّدَةٍ",
+        "teksLatin": "Fī ‘amadim mumaddadah(tin).",
+        "teksIndonesia": "(sedangkan mereka) diikat pada tiang-tiang yang panjang.",
+        "audio": {
+          "01": "https://cdn.equran.id/audio-partial/Abdullah-Al-Juhany/104009.mp3",
+          "02": "https://cdn.equran.id/audio-partial/Abdul-Muhsin-Al-Qasim/104009.mp3",
+          "03": "https://cdn.equran.id/audio-partial/Abdurrahman-as-Sudais/104009.mp3",
+          "04": "https://cdn.equran.id/audio-partial/Ibrahim-Al-Dossari/104009.mp3",
+          "05": "https://cdn.equran.id/audio-partial/Misyari-Rasyid-Al-Afasi/104009.mp3",
+          "06": "https://cdn.equran.id/audio-partial/Yasser-Al-Dosari/104009.mp3"
+        },
+        "tajweedHtml": "فِى عَمَ<tajweed class=idgham_ghunnah>دٍ م</tajweed>ُّمَدَّدَةِۭ <span class=end>٩</span>"
+      }
+    ],
+    "suratSelanjutnya": {
+      "nomor": 105,
+      "nama": "الفيل",
+      "namaLatin": "Al-Fil",
+      "jumlahAyat": 5
+    },
+    "suratSebelumnya": {
+      "nomor": 103,
+      "nama": "العصر",
+      "namaLatin": "Al-'Asr",
+      "jumlahAyat": 3
+    }
+  }
+}
